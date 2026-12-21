@@ -883,6 +883,7 @@ It also introduces **ALEM**—**Accuracy, Latency, Energy, and Memory**—as a u
   [![Paper](https://img.shields.io/badge/arXiv-2312.07953-b31b1b.svg)](https://arxiv.org/abs/2309.06180)
 
 + **KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization** (2024, NeurIPS)  
++ **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
   [![Paper](https://img.shields.io/badge/NeurIPS-2024-8A2BE2.svg)](https://arxiv.org/abs/2401.18079)  
   [![Code](https://img.shields.io/github/stars/SqueezeAILab/KVQuant.svg?style=social&label=Star)](https://github.com/SqueezeAILab/KVQuant)
 
